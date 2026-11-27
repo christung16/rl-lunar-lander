@@ -1,0 +1,5 @@
+notebook
+jupyterlab
+box2d-py
+stable-baselines3[extra]>=2.0.0a4
+gymnasium[other]

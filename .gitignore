@@ -2,3 +2,11 @@ tb_logs/
 videos/
 models/
 *.zip
+CARTPOLE_README.*
+setup*
+TEACHER*
+CartPole*
+INSTALLATION*
+NEXT_STEPS*
+QUICK_START*
+
