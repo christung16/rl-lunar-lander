@@ -1,5 +1,13 @@
-notebook
-jupyterlab
-box2d-py
-stable-baselines3[extra]>=2.0.0a4
-gymnasium[other]
+# Core Jupyter & Python 3.14 compatibility
+jupyterlab>=4.3.0
+notebook>=7.3.0
+jupyter_server>=2.15.0
+tornado>=6.4.2
+
+# RL & LunarLander environment
+gymnasium[box2d,other]>=1.0.0
+stable-baselines3[extra]>=2.4.0
+
+# TensorBoard integration
+tensorboard>=2.18.0
+jupyterlab-tensorboard-pro>=4.0.0
